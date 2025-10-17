@@ -15,6 +15,13 @@ This folder contains a modern, local-first Python implementation of the Webb-sit
 - `scrapers/cli.py` – entrypoint to run scrapers
 - `scrapers/*.py` – individual scraper implementations (start as mocks)
 
+### HKEX Documents on Display (DoD)
+
+- Scraper key: `hkex_dod`
+- Uses HKEX titleSearch with `t1code=56000` per VB parity
+- Skips expired entries whose link ends with `dod/en.html`
+- Maintains a small seen-state JSON (`hkex_dod_state.json`) in the output folder to avoid duplicates across runs
+
 ## Install
 
 Create a virtual environment and install dependencies:
@@ -43,6 +50,12 @@ Enable real HTTP calls later (requires site-specific setup):
 
 ```zsh
 python -m scrapers.cli run --only hkma_efbs --out ./out --from 2024-01-01 --to 2024-12-31
+```
+
+Run HKEX DoD for a given day range and write CSV plus incremental state:
+
+```zsh
+python -m scrapers.cli run --only hkex_dod --out ./out --from 2025-10-15 --to 2025-10-17
 ```
 
 ### Live HKEX Buybacks
