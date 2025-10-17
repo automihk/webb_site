@@ -1,0 +1,62 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Build / dist
+build/
+dist/
+
+out/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.iml
+
+# Node
+node_modules/
+
+# Project-specific
+python-scrapers/.venv/
+python-scrapers/out/
+Enigma schema/enigma251011.7z
+
+# Archives / large binaries
+*.7z
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.xz
+
+# Secrets / keys
+*.keys.csv
+*.pem
+*.key
+*.p12
+*.pfx
